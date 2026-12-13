@@ -1,6 +1,13 @@
 // js/logo.js
 const rules = [];
 
+// Must stay first: the first matching rule wins (overrides Christmas)
+registerLogoRule({
+    name: 'next-chapter',
+    // 13/12 2026 -> 27/12 2026
+    matches: date => date >= new Date(2026, 11, 13) && date < new Date(2026, 11, 27),
+    src: 'resources/img/AceAttorneydleLogo_NextChapter.png'
+})
 registerLogoRule({
     name: 'pride',
     matches: date => date.getMonth() === 5, // June

@@ -31,8 +31,7 @@
 }*/
 
 
-/* TODO A REMETTRE UNE FOIS LA BLAGUE FINIE*/
-
+/* Anciens arrière-plans (à remettre après l'événement Next Chapter)
 #office {
     background: url(' ../../resources/img/wright_law_office.png') no-repeat center center;
     background-size: cover;
@@ -55,6 +54,33 @@
 
 #edgeworthoffice {
     background: url(' ../../resources/img/edgeworthsoffice.png') no-repeat center center;
+    background-size: cover;
+}
+*/
+
+/* Arrière-plans Ace Attorney Next Chapter */
+#office { /* guess.html */
+    background: url('../../resources/img/background_AA_NC_1.png') no-repeat center center;
+    background-size: cover;
+}
+
+#detention { /* silhouette.html */
+    background: url('../../resources/img/background_AA_NC_2.png') no-repeat center center;
+    background-size: cover;
+}
+
+#lobby { /* quote.html */
+    background: url('../../resources/img/background_AA_NC_3.png') no-repeat center center;
+    background-size: cover;
+}
+
+#police { /* case.html */
+    background: url('../../resources/img/background_AA_NC_4.png') no-repeat center center;
+    background-size: cover;
+}
+
+#edgeworthoffice { /* guess-unlimited.html */
+    background: url('../../resources/img/background_AA_NC_1.png') no-repeat center center;
     background-size: cover;
 }
 

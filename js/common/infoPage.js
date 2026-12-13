@@ -17,6 +17,12 @@ await dataLoaded;
 // Patch notes data
 const patchNotes = [
     {
+        date: "12-13-2026",
+        text: `
+        <b>Minor changes</b>:
+        <br>Logo and backgrounds because AA7 IS ANNONCED !!!!!!`
+    },
+    {
         date: "11-13-2026",
         text: `
         Hello everybody, we thought it would be nice to write a short message, first and foremost to wish you <b>Happy Holidays</b> and also to announce we are adding two long awaited features !

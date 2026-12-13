@@ -10,17 +10,29 @@
         "status": "Arrested",
         "eyes": "Brown",
         "hair": "Black",
-        "french": [
-            "Oleg Loche",
-            "Acro"
-        ],
         "debut": "Turnabout Big Top",
         "name": "Acro",
         "url": "https://aceattorney.fandom.com/wiki/Acro",
         "game_url": "https://aceattorney.fandom.com/wiki/List_of_Profiles_in_Phoenix_Wright:_Ace_Attorney_-_Justice_for_All",
         "mugshot": "https://static.wikia.nocookie.net/aceattorney/images/1/1d/Acro_mugshot.png/revision/latest?cb=20160121001534",
         "age": "26",
-        "gender": "Male"
+        "gender": "Male",
+        "names": {
+            "en": {"display": "Acro", "aliases":["Ken Dingling"]},
+            "fr": {"display": "Acro", "aliases":["Oleg Loche"]},
+            "de": {"display": "Acro", "aliases":["Ken Dingling"]},
+            "ja": {"display": "アクロ", "aliases":["木下 大作"]},
+            "ja-Latn": {"display": "Akuro", "aliases":["Kinoshita Daisaku"]},
+            "ko": {"display": "아크로", "aliases":["키노시타 다이사쿠"]},
+            "ko-Latn": {"display": "Akeulo", "aliases":["Kinoshita Daisaku"]},
+            "zh-Hans": {"display": "阿克罗", "aliases":["木下 大作"]},
+            "zh-Hant": {"display": "阿克羅", "aliases":["木下 大作"]},
+            "zh-Latn": {"display": "Akeluo", "aliases":["Muxia Dazuo"]},
+            "es-419-fan": {"display": "Acro", "aliases":["Ken Volter"]},
+            "pt-BR": {"display": "Saltim", "aliases":["Lúcio Balancini"]},
+            "pt-BR-fan": {"display": "Acro", "aliases":["Cauã Bambo"]},
+            "ru-fan": {"display": "Acro", "aliases":["Ken Kennat"]}
+        }
     },
     {
         "image": [
@@ -36,14 +48,23 @@
         "status": "Incarcerated",
         "eyes": "Green",
         "hair": "White",
-        "french": null,
         "debut": "Turnabout Ablaze",
         "name": "Quercus Alba",
         "url": "https://aceattorney.fandom.com/wiki/Quercus_Alba",
         "game_url": "https://aceattorney.fandom.com/wiki/List_of_Profiles_in_Ace_Attorney_Investigations:_Miles_Edgeworth",
         "mugshot": "https://static.wikia.nocookie.net/aceattorney/images/9/97/FakeAlbaHD.png/revision/latest?cb=20210307215850",
         "age": "72",
-        "gender": "Male"
+        "gender": "Male",
+        "names": {
+            "en": {"display": "Quercus Alba", "aliases":["Carnage Onred"]},
+            "fr": {"display": "Quercus Alba", "aliases":[]},
+            "ja": {"display": "カーネイジ・オンレッド", "aliases":[]},
+            "ja-Latn": {"display": "Kāneiji Onreddo", "aliases":[]},
+            "zh-Hans": {"display": "康乃基·雷德", "aliases":[]},
+            "zh-Hant": {"display": "康乃基·雷德", "aliases":[]},
+            "zh-Latn": {"display": "Kangnaiji Leide", "aliases":[]},
+            "pt-BR-fan": {"display": "Quercus Alba", "aliases":[]}
+        }
     },
     {
         "image": [
