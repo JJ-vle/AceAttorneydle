@@ -20,7 +20,7 @@ const patchNotes = [
         date: "12-13-2026",
         text: `
         <b>Minor changes</b>:
-        <br>Logo and backgrounds because AA7 IS ANNONCED !!!!!!`
+        <br>Updated Logo and Backgrounds for a certain announcement`
     },
     {
         date: "11-13-2026",
